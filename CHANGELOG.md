@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Tag the Grafana dashboards with `owner:team-moose` instead of `owner:team-atlas`, as Team Moose took over Team Atlas's work.
 - Update architect to v10.18.0 (giantswarm/strimzi-kafka-operator#215)
 - Update actions/create-github-app-token to v3.4.0 (giantswarm/strimzi-kafka-operator#219)
 - Make the e2e perf suite report throughput without thresholds. It fails only when the perf tool output can't be parsed.

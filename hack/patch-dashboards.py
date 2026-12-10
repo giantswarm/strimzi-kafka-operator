@@ -24,7 +24,7 @@ For every dashboard JSON given as an argument:
     * set `editable: false`
     * set `graphTooltip: 1` (shared crosshair across panels)
     * set `refresh: 2` on query template variables (reload on time range change)
-    * add `owner:team-atlas`, `topic:kafka`, `component:<name>` tags
+    * add `owner:team-moose`, `topic:kafka`, `component:<name>` tags
 """
 import json
 import os
@@ -52,7 +52,7 @@ CLUSTER_VAR_RELABEL = {
     "strimzi_mirror_maker_cluster_name": "MirrorMaker Cluster",
 }
 
-BASE_TAGS = ["owner:team-atlas", "topic:kafka"]
+BASE_TAGS = ["owner:team-moose", "topic:kafka"]
 
 CLUSTER_VAR = {
     "current": {},
